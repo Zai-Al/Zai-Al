@@ -15,4 +15,4 @@ I am interested in full-stack development and enjoy building complete systems fr
 - Building structured and maintainable applications
 
 🚀 Currently
-- Working on new projects that will be shared soon
+- Currently working on new projects using ASP.NET and React
