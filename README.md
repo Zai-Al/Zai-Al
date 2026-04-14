@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Zainab 👋
 
-<!--
-**Zai-Al/Zai-Al** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a final-year ICT (Programming) student at Bahrain Polytechnic, currently completing my industrial training.
 
-Here are some ideas to get you started:
+I am interested in full-stack development and enjoy building complete systems from requirements and system design to implementation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Main Technologies
+- C#, ASP.NET Core, ASP.NET MVC
+- React, JavaScript, TypeScript
+- SQL Server, PostgreSQL
+
+🧠 Interests
+- System design and architecture
+- UML diagrams and database design
+- Building structured and maintainable applications
+
+🚀 Currently
+- Working on new projects that will be shared soon
